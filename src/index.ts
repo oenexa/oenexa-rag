@@ -1,10 +1,13 @@
 import http from 'node:http';
 import { RagService } from './service/RagService.js';
+import { BankingPiiRedactionGuard } from './service/BankingPiiRedactionGuard.js';
 
 export * from './domain/types.js';
 export * from './service/RagService.js';
+export * from './service/BankingPiiRedactionGuard.js';
 
 const rag = new RagService();
+const piiGuard = new BankingPiiRedactionGuard();
 const PORT = Number(process.env.PORT) || 8087;
 
 export const server = http.createServer((req, res) => {
