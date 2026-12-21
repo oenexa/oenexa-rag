@@ -1,4 +1,4 @@
-﻿# API Specification: oenexa-rag
+# API Specification: oenexa-rag
 
 > **Synchronous Protocol:** REST (OpenAPI 3.1) / gRPC (HTTP/2)  
 > **Base Path:** /v1  
