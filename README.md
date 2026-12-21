@@ -10,9 +10,4 @@ This repository authoritatively owns the **AI Knowledge & RAG Domain**:
 - **Database Boundary**: Isolated `oenexa-rag-prod-db` (pgvector). Zero shared databases.
 
 ## Documentation
-- [Documentation Index](docs/README.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [API Specification](docs/API.md)
-- [Changelog](docs/CHANGELOG.md)
-- [Security](docs/SECURITY.md)
-- [Roadmap](docs/ROADMAP.md)
+- [Architecture & Operations Baseline](docs/ARCHITECTURE.md)
